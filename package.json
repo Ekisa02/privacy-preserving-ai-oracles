@@ -1,0 +1,20 @@
+{
+  "name": "privacy-preserving-ai-oracles",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "lint": "eslint . --ext .js,.ts"
+  },
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.0",
+    "@nomiclabs/hardhat-waffle": "^2.0.3",
+    "chai": "^4.3.6",
+    "ethers": "^5.7.0",
+    "hardhat": "^2.14.0",
+    "mocha": "^10.2.0",
+    "solidity-coverage": "^0.8.0",
+    "@openzeppelin/contracts": "^4.9.0"
+  }
+}
